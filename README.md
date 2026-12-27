@@ -144,3 +144,12 @@ If you found this curated list helpful:
 - 🍴 **Fork** it to customize or contribute new tools and resources
 - 📢 **Share** it with your HR-tech, benefits compliance, and healthcare engineering teams
 - ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Health-Compliance-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Health-Compliance-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Health-Compliance-Management_growth.svg">
+  </picture>
+</a>
